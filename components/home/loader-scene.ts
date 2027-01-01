@@ -92,7 +92,10 @@ function wall(halfW: number, halfH: number) {
   const halves: number[] = [];
   const nx = Math.ceil((halfW / CELL - COLS / 2) + 2);
   const ny = Math.ceil((halfH / CELL - ROWS / 2) + 2);
-  const lit = (x: number, y: number) => inside(I[0], x, y) || inside(A[0], x, y);
+  // The A is its outline minus the gap between the feet and minus the counter, exactly as markPath
+  // fills it with the even-odd rule. Only the outline is filled here, which would make a solid wedge.
+  const inA = (x: number, y: number) => inside(A[0], x, y) && !inside(A[1], x, y) && !inside(A[2], x, y);
+  const lit = (x: number, y: number) => inside(I[0], x, y) || inA(x, y);
   for (let i = -nx; i < COLS + nx; i++)
     for (let j = -ny; j < ROWS + ny; j++) {
       const x = (i + 0.5 - COLS / 2) * CELL;

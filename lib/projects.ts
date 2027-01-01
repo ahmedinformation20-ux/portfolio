@@ -351,6 +351,47 @@ export const projects: Project[] = [
       "Kept it serverless: it saves in the browser, so it opens and works with nothing installed.",
     ],
   },
+{
+    slug: "portfolio-site",
+    title: "This site",
+    kind: "Front end",
+    summary:
+      "The site you are reading. One list of projects draws every card, page, link and the drawing in the skills section, and the opening is a wall of steel blocks that builds the initials.",
+    intro:
+      "A portfolio goes stale the moment adding a project means editing five files. Here one list holds every project, and the home page, each project page, the next-project link and the drawing in the skills section all read from it, so a new entry is one object and its pictures. The opening is drawn by hand in WebGL2 with no 3D library behind it: a wall of steel blocks turns, separates and builds the two initials, and the hero underneath moves as the page scrolls.",
+    stack: ["Next.js", "React", "TypeScript", "WebGL2", "GSAP"],
+    code: "https://github.com/ahmedinformation20-ux/portfolio",
+    look: { bg: "#0d0f13", fg: "#f2f4f8", glow: "#8fb6ff", dark: true },
+    shots: [
+      {
+        src: "/work/portfolio-hero.jpg",
+        width: 1356,
+        height: 847,
+        alt: "The top of the portfolio: a large name, a portrait, and a line about what is built",
+        caption: "The hero, with the portrait and the name.",
+      },
+      {
+        src: "/work/portfolio-work.jpg",
+        width: 1356,
+        height: 847,
+        alt: "A project card on the work section, with its pictures, the stack used and a link into the project",
+        caption: "A card in the work list: the pictures, the stack, and a way into the project.",
+      },
+      {
+        src: "/work/portfolio-skills.jpg",
+        width: 1356,
+        height: 847,
+        alt: "The skills section, with the drawing of a stack of screens beside the list",
+        caption: "The drawing beside the skills list, built from the same project list.",
+      },
+    ],
+    did: [
+      "Held every project in one typed list, so the cards, the pages, the next-project link and the skills drawing cannot drift apart.",
+      "Wrote the opening in raw WebGL2: one shader pair, instanced blocks, no 3D library in the bundle.",
+      "Made the whole thing readable without JavaScript-heavy waiting: the name and the text are in the HTML, and the canvas only decorates them.",
+      "Kept the weight down: no icon font, no component library, the icons and the mark drawn as paths.",
+    ],
+  },
 ];
 
 /** The project's colours as CSS variables, for an element with the class `look` (globals.css). */

@@ -49,7 +49,7 @@ export const site: Site = {
   instagram: "",
   // TODO: your photo at public/portrait/photo.webp, 1000 by 914, then "/portrait/photo.webp" here.
   photo: "/portrait/photo.webp",
-  photoMachine: "",
+  photoMachine: "/portrait/photo-machine.webp",
   pitch: "I read data with SQL, Power BI and Python, and I keep the machines that produce it running.",
   about:
     "I'm an IT student in Ismailia. I did a help desk traineeship at IETOS, fixing hardware, Windows and network problems for the people using them. The rest of my time goes on data: cleaning it in Excel and SQL, then building Power BI reports that answer a question instead of showing every number.",

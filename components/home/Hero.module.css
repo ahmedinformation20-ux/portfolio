@@ -50,17 +50,17 @@
 }
 
 .first {
-  right: calc(50% + var(--h) * 0.128);
+  right: calc(50% + var(--h) * 0.110);
 }
 
 .last {
-  left: calc(50% + var(--h) * 0.245);
+  left: calc(50% + var(--h) * 0.186);
 }
 
 .role {
   position: absolute;
   /* clear of the portrait: its width is 0.941 of its height, and it is centred */
-  left: calc(50% + var(--h) * 0.4376 + 20px);
+  left: calc(50% + var(--h) * 0.4595 + 20px);
   right: 5vw;
   top: calc(var(--eye) + var(--size) + 10px);
   font-size: clamp(13px, 1.05vw, 17px);
@@ -71,7 +71,7 @@
   position: absolute;
   bottom: 0;
   left: 50%;
-  height: calc(var(--h) * 0.80);
+  height: calc(var(--h) * 0.84);
   aspect-ratio: 1000/914;
   transform: translateX(-50%);
   transform-origin: 50% 100%;
